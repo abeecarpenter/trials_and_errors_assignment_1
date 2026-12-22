@@ -1,0 +1,129 @@
+participant_ID,condition,participant_age,participant_living,participant_gender,participant_bristol_length,participant_local_length,participant_local,walk_freq,outdoor_freq,general_curiosity,intro_identity_1,intro_identity_2,intro_identity_3,intro_identity_4,intro_identity_5,intro_identity_6,intro_identity_mean,final_identity_1,final_identity_2,final_identity_3,final_identity_4,final_identity_5,final_identity_6,final_identity_mean,local_area_relationship
+P001,control,35-49,Other,NB,21,21,Totterdown,Rarely,30-60 minutes,3,3,3,3,3,4,3,3.1666666666666665,3,4,4,4,3,3,3.5,3
+P002,control,35-49,Living alone,M,6,6,Southville,A few times a week,30-60 minutes,6,4,4,3,4,4,4,3.8333333333333335,3,3,5,4,4,5,4.0,4
+P003,control,35-49,Living alone,F,26,9,Bishopston,Once a month,1-2 hours,2,4,3,4,4,4,4,3.8333333333333335,3,3,3,4,3,4,3.3333333333333335,3
+P004,control,25-34,Living with a partner,F,12,1,Southville,A few times a week,30-60 minutes,3,2,2,2,2,3,2,2.1666666666666665,2,3,2,1,2,1,1.8333333333333333,2
+P005,curiosity,35-49,Living alone,M,13,3,Bishopston,A few times a week,30-60 minutes,5,4,3,3,4,3,5,3.6666666666666665,3,4,4,3,4,4,3.6666666666666665,3
+P006,control,25-34,Living with a partner,Prefer not to say,13,13,Bedminster,A few times a week,2-4 hours,1,5,5,5,5,5,5,5.0,5,5,5,5,5,4,4.833333333333333,4
+P007,curiosity,75+,Living with housemates,Prefer not to say,29,13,St George,A few times a week,More than 4 hours,1,3,3,4,4,3,3,3.3333333333333335,3,3,3,4,4,5,3.6666666666666665,3
+P008,curiosity,50-64,Living with housemates,M,15,4,Southville,A few times a month,30-60 minutes,10,1,2,2,1,2,2,1.6666666666666667,2,1,2,3,2,3,2.1666666666666665,4
+P009,curiosity,50-64,Living with a partner,M,21,1,Southville,A few times a week,30-60 minutes,9,4,4,4,4,4,3,3.8333333333333335,5,4,3,3,4,3,3.6666666666666665,3
+P010,control,25-34,Living with family,Prefer not to say,16,1,Other,A few times a week,1-2 hours,7,3,2,2,3,2,2,2.3333333333333335,2,3,3,2,3,4,2.8333333333333335,4
+P011,curiosity,25-34,Living with family,F,22,8,Bishopston,Rarely,30-60 minutes,1,3,3,2,2,2,3,2.5,3,4,3,3,4,3,3.3333333333333335,5
+P012,control,18-24,Living with housemates,F,21,2,Easton,A few times a week,Less than 30 minutes,8,4,4,5,4,4,4,4.166666666666667,3,4,4,3,3,4,3.5,1
+P013,curiosity,50-64,Living with a partner,F,11,8,Bishopston,A few times a week,30-60 minutes,3,4,4,3,3,4,3,3.5,5,4,5,5,5,5,4.833333333333333,3
+P014,control,18-24,Living with family,F,28,7,Other,Rarely,1-2 hours,8,4,3,3,3,3,3,3.1666666666666665,4,5,3,3,4,4,3.8333333333333335,3
+P015,curiosity,25-34,Other,Prefer not to say,5,2,Clifton,A few times a month,1-2 hours,5,4,3,2,3,3,3,3.0,3,3,4,2,3,3,3.0,3
+P016,curiosity,25-34,Living with a partner,Prefer not to say,4,2,Bishopston,Daily,Less than 30 minutes,1,5,4,5,5,3,3,4.166666666666667,4,4,4,4,4,4,4.0,4
+P017,control,65-74,Living with children,Prefer not to say,3,2,St George,Rarely,30-60 minutes,7,2,2,2,1,2,1,1.6666666666666667,2,1,2,1,2,2,1.6666666666666667,2
+P018,curiosity,35-49,Living with a partner,F,19,3,Other,A few times a month,30-60 minutes,5,2,3,3,2,2,2,2.3333333333333335,2,3,2,1,3,3,2.3333333333333335,4
+P019,curiosity,35-49,Living with a partner,NB,20,18,Clifton,A few times a week,1-2 hours,6,3,3,3,4,4,3,3.3333333333333335,3,4,4,4,2,4,3.5,3
+P020,curiosity,50-64,Living with housemates,F,25,12,Redland,Daily,Less than 30 minutes,6,4,4,3,3,3,3,3.3333333333333335,4,4,4,3,4,4,3.8333333333333335,3
+P021,control,18-24,Living with housemates,F,18,1,Other,Once a month,Less than 30 minutes,8,3,2,4,3,3,3,3.0,3,3,2,3,4,3,3.0,2
+P022,control,35-49,Living with children,M,15,6,Redland,A few times a month,2-4 hours,9,4,3,2,4,3,3,3.1666666666666665,3,3,3,2,3,3,2.8333333333333335,1
+P023,curiosity,35-49,Living alone,NB,9,5,Southville,A few times a week,30-60 minutes,2,4,3,2,2,2,3,2.6666666666666665,3,3,4,2,2,3,2.8333333333333335,3
+P024,control,25-34,Living with a partner,NB,17,17,Other,Rarely,1-2 hours,9,4,3,4,4,4,3,3.6666666666666665,3,4,3,4,4,4,3.6666666666666665,3
+P025,curiosity,65-74,Living with family,F,14,7,Bedminster,Once a month,30-60 minutes,10,4,3,2,3,4,1,2.8333333333333335,3,3,3,3,4,3,3.1666666666666665,4
+P026,control,35-49,Living with housemates,NB,15,15,Redland,Daily,Less than 30 minutes,9,4,3,3,3,3,4,3.3333333333333335,4,4,4,4,4,4,4.0,4
+P027,curiosity,50-64,Living alone,F,1,1,St George,A few times a week,30-60 minutes,10,3,3,3,3,3,3,3.0,3,3,3,3,3,3,3.0,2
+P028,curiosity,65-74,Other,M,21,5,Bedminster,A few times a week,1-2 hours,10,4,3,3,3,3,3,3.1666666666666665,3,3,3,2,3,4,3.0,3
+P029,control,35-49,Living with a partner,M,22,21,Totterdown,A few times a month,2-4 hours,7,4,4,2,3,4,3,3.3333333333333335,4,4,3,5,4,4,4.0,5
+P030,control,25-34,Living with a partner,M,22,14,Totterdown,Daily,2-4 hours,1,4,4,4,4,3,5,4.0,3,4,4,5,4,5,4.166666666666667,5
+P031,control,18-24,Living with children,F,3,2,Clifton,A few times a month,30-60 minutes,7,4,4,3,3,3,4,3.5,2,2,2,2,2,2,2.0,1
+P032,control,35-49,Living with housemates,M,16,11,Southville,Once a month,1-2 hours,10,4,4,4,4,3,4,3.8333333333333335,4,3,3,3,3,3,3.1666666666666665,3
+P033,curiosity,25-34,Other,F,23,19,Other,Rarely,30-60 minutes,5,5,3,4,2,4,3,3.5,4,5,5,4,5,4,4.5,5
+P034,control,25-34,Living with a partner,M,25,7,Easton,A few times a week,30-60 minutes,6,4,5,5,4,4,4,4.333333333333333,5,4,5,4,5,4,4.5,2
+P035,curiosity,65-74,Living with family,F,11,6,St George,Once a month,2-4 hours,10,3,3,3,2,2,4,2.8333333333333335,4,3,4,4,3,4,3.6666666666666665,3
+P036,curiosity,25-34,Living with family,F,12,12,Redland,Daily,Less than 30 minutes,7,3,4,4,4,4,4,3.8333333333333335,5,4,4,4,4,5,4.333333333333333,5
+P037,curiosity,18-24,Other,F,10,2,Bedminster,Once a month,Less than 30 minutes,5,4,4,3,3,4,4,3.6666666666666665,5,4,3,4,4,3,3.8333333333333335,3
+P038,control,25-34,Living alone,M,16,6,Totterdown,Daily,30-60 minutes,7,4,3,2,4,3,3,3.1666666666666665,4,3,4,3,4,4,3.6666666666666665,1
+P039,curiosity,65-74,Living with a partner,M,8,2,St George,A few times a week,Less than 30 minutes,9,2,3,1,3,2,3,2.3333333333333335,2,3,3,3,1,2,2.3333333333333335,3
+P040,control,25-34,Living alone,F,6,2,Easton,Once a month,30-60 minutes,3,2,2,2,3,2,2,2.1666666666666665,1,2,2,3,2,2,2.0,4
+P041,control,35-49,Living with a partner,F,12,2,Other,Daily,1-2 hours,8,2,4,2,3,3,2,2.6666666666666665,2,1,3,4,3,4,2.8333333333333335,3
+P042,curiosity,18-24,Living with a partner,M,24,15,Clifton,A few times a week,30-60 minutes,2,3,4,3,3,3,3,3.1666666666666665,3,3,2,1,3,2,2.3333333333333335,3
+P043,curiosity,25-34,Living with a partner,Prefer not to say,28,27,Easton,A few times a month,2-4 hours,7,4,4,3,4,3,3,3.5,4,4,4,4,3,3,3.6666666666666665,4
+P044,control,25-34,Living with a partner,M,21,19,St George,A few times a month,2-4 hours,2,5,2,3,3,3,4,3.3333333333333335,4,4,4,2,3,3,3.3333333333333335,3
+P045,control,18-24,Living with children,F,8,7,Easton,A few times a month,30-60 minutes,4,3,4,4,3,3,3,3.3333333333333335,3,3,4,2,3,4,3.1666666666666665,2
+P046,curiosity,35-49,Living with children,Prefer not to say,26,2,St George,A few times a month,30-60 minutes,7,2,4,2,3,4,3,3.0,4,3,3,4,4,4,3.6666666666666665,4
+P047,control,35-49,Living alone,F,28,20,St George,A few times a week,30-60 minutes,3,3,3,4,3,4,3,3.3333333333333335,4,3,4,3,4,4,3.6666666666666665,3
+P048,control,50-64,Living alone,F,4,1,Bishopston,A few times a week,1-2 hours,2,3,3,4,2,3,4,3.1666666666666665,4,4,4,4,3,4,3.8333333333333335,4
+P049,curiosity,25-34,Living with housemates,F,26,6,Redland,A few times a week,30-60 minutes,10,3,2,2,2,3,3,2.5,2,2,3,3,4,4,3.0,4
+P050,control,25-34,Living with a partner,F,8,1,Totterdown,Daily,1-2 hours,7,3,4,4,3,3,3,3.3333333333333335,3,4,4,4,3,2,3.3333333333333335,2
+P051,curiosity,18-24,Living with a partner,F,26,24,Bishopston,Rarely,30-60 minutes,1,5,5,4,5,5,5,4.833333333333333,5,5,5,5,5,5,5.0,4
+P052,control,25-34,Living with a partner,M,28,15,Other,A few times a month,1-2 hours,8,3,4,3,4,4,3,3.5,3,4,4,5,3,3,3.6666666666666665,4
+P053,curiosity,35-49,Living with a partner,M,18,10,Bishopston,A few times a week,30-60 minutes,3,4,5,2,3,4,3,3.5,2,3,3,3,4,4,3.1666666666666665,2
+P054,curiosity,25-34,Living with children,F,28,19,Southville,A few times a week,30-60 minutes,2,4,3,2,3,4,3,3.1666666666666665,5,4,3,5,4,4,4.166666666666667,4
+P055,control,18-24,Living alone,Prefer not to say,28,17,Southville,Rarely,More than 4 hours,3,3,2,3,3,3,2,2.6666666666666665,4,4,4,2,5,3,3.6666666666666665,4
+P056,control,25-34,Living with housemates,F,5,5,Totterdown,Daily,2-4 hours,5,4,3,2,2,2,3,2.6666666666666665,3,3,2,3,3,3,2.8333333333333335,3
+P057,curiosity,25-34,Living with family,M,9,4,Easton,A few times a month,Less than 30 minutes,8,3,1,2,2,2,3,2.1666666666666665,4,3,3,3,3,3,3.1666666666666665,5
+P058,curiosity,50-64,Living with a partner,F,4,2,Redland,A few times a week,2-4 hours,10,5,3,4,3,2,3,3.3333333333333335,3,3,4,2,3,3,3.0,3
+P059,control,50-64,Living with a partner,F,27,24,Totterdown,A few times a month,1-2 hours,7,3,4,4,3,4,3,3.5,4,4,4,4,4,4,4.0,4
+P060,control,18-24,Living with a partner,M,22,17,St George,Daily,2-4 hours,7,4,4,3,3,4,4,3.6666666666666665,4,4,4,4,2,4,3.6666666666666665,3
+P061,control,75+,Living with family,F,17,10,Bedminster,Rarely,2-4 hours,7,5,4,5,4,4,3,4.166666666666667,5,4,5,4,4,5,4.5,2
+P062,control,25-34,Living alone,F,9,1,Redland,Rarely,30-60 minutes,8,2,4,4,3,3,2,3.0,2,3,1,3,3,2,2.3333333333333335,1
+P063,curiosity,75+,Living alone,F,1,1,Redland,A few times a month,Less than 30 minutes,1,3,2,2,2,2,2,2.1666666666666665,3,2,2,2,3,2,2.3333333333333335,4
+P064,control,25-34,Living with housemates,F,21,20,St George,A few times a month,30-60 minutes,4,3,4,2,3,3,3,3.0,4,4,4,4,3,4,3.8333333333333335,4
+P065,curiosity,18-24,Living alone,M,20,5,St George,Rarely,1-2 hours,6,3,3,4,3,3,4,3.3333333333333335,4,4,4,4,3,3,3.6666666666666665,4
+P066,control,25-34,Living alone,M,13,2,Clifton,A few times a month,1-2 hours,9,3,4,2,3,3,3,3.0,3,3,3,4,2,3,3.0,3
+P067,control,35-49,Living with a partner,M,28,6,Totterdown,Daily,30-60 minutes,2,3,3,4,4,4,3,3.5,3,4,3,4,5,3,3.6666666666666665,3
+P068,curiosity,50-64,Living alone,Prefer not to say,16,5,St George,A few times a month,Less than 30 minutes,1,1,2,3,3,3,3,2.5,3,3,2,3,2,4,2.8333333333333335,4
+P069,curiosity,35-49,Living with children,NB,29,2,Southville,A few times a month,2-4 hours,10,3,3,4,5,3,3,3.5,3,3,4,3,3,4,3.3333333333333335,3
+P070,curiosity,25-34,Living alone,F,13,13,Other,A few times a week,More than 4 hours,2,4,4,4,4,4,5,4.166666666666667,3,4,4,4,4,5,4.0,4
+P071,control,35-49,Living with family,Prefer not to say,14,14,Bedminster,A few times a month,1-2 hours,7,3,3,3,3,3,4,3.1666666666666665,3,2,3,2,4,3,2.8333333333333335,3
+P072,control,35-49,Living with a partner,F,3,3,Totterdown,Rarely,30-60 minutes,3,4,2,3,2,2,3,2.6666666666666665,4,4,4,3,3,3,3.5,4
+P073,curiosity,18-24,Living with housemates,F,29,11,Southville,Rarely,30-60 minutes,10,5,5,4,4,4,5,4.5,5,5,3,4,5,5,4.5,3
+P074,control,25-34,Living with a partner,F,6,3,Easton,A few times a week,Less than 30 minutes,2,3,3,3,2,3,3,2.8333333333333335,4,3,4,3,3,3,3.3333333333333335,3
+P075,control,25-34,Living alone,M,18,15,St George,Daily,2-4 hours,7,3,2,3,1,3,2,2.3333333333333335,3,3,2,3,3,3,2.8333333333333335,3
+P076,control,50-64,Other,M,19,16,St George,Never,Less than 30 minutes,2,3,4,4,4,4,4,3.8333333333333335,5,4,4,4,4,4,4.166666666666667,3
+P077,curiosity,35-49,Living with children,F,5,3,Redland,Once a month,1-2 hours,3,3,3,3,3,3,3,3.0,3,4,3,4,5,3,3.6666666666666665,4
+P078,curiosity,75+,Living with children,F,15,6,Southville,Daily,30-60 minutes,7,3,3,4,3,3,3,3.1666666666666665,4,3,3,3,2,2,2.8333333333333335,3
+P079,control,25-34,Living with a partner,M,25,16,Redland,Rarely,1-2 hours,4,3,3,4,3,4,4,3.5,3,4,4,2,4,3,3.3333333333333335,2
+P080,curiosity,50-64,Living alone,Prefer not to say,2,2,Clifton,Rarely,1-2 hours,1,2,3,1,2,3,2,2.1666666666666665,3,2,1,2,1,2,1.8333333333333333,3
+P081,curiosity,50-64,Living with a partner,F,10,4,Redland,A few times a week,2-4 hours,5,4,3,3,3,2,3,3.0,3,3,4,3,3,3,3.1666666666666665,4
+P082,curiosity,18-24,Living with family,M,24,8,Clifton,A few times a month,30-60 minutes,9,3,4,4,4,3,3,3.5,4,4,4,4,5,5,4.333333333333333,5
+P083,control,35-49,Living with a partner,Prefer not to say,30,4,Clifton,A few times a week,Less than 30 minutes,8,4,3,2,3,3,4,3.1666666666666665,3,3,3,4,3,3,3.1666666666666665,3
+P084,control,50-64,Living with children,Prefer not to say,18,3,St George,Daily,Less than 30 minutes,9,4,4,4,4,4,4,4.0,4,4,4,3,4,4,3.8333333333333335,3
+P085,curiosity,65-74,Living with a partner,Prefer not to say,27,3,Easton,A few times a week,2-4 hours,10,4,3,4,4,4,3,3.6666666666666665,3,3,3,3,2,4,3.0,2
+P086,control,25-34,Other,M,13,11,Redland,Once a month,2-4 hours,9,3,3,2,3,3,4,3.0,4,5,3,4,5,4,4.166666666666667,5
+P087,curiosity,25-34,Living with a partner,F,5,5,Southville,Daily,1-2 hours,7,2,3,3,2,2,3,2.5,3,3,3,4,3,3,3.1666666666666665,4
+P088,control,50-64,Living with children,F,23,18,Clifton,A few times a week,1-2 hours,4,2,4,3,4,3,4,3.3333333333333335,3,3,2,4,3,2,2.8333333333333335,3
+P089,curiosity,50-64,Living alone,F,24,19,St George,A few times a week,1-2 hours,5,3,2,2,2,2,2,2.1666666666666665,2,2,3,3,3,2,2.5,3
+P090,curiosity,25-34,Living with a partner,Prefer not to say,1,1,Bedminster,A few times a week,30-60 minutes,1,4,3,3,3,3,2,3.0,2,2,3,2,2,3,2.3333333333333335,2
+P091,curiosity,18-24,Living with housemates,F,22,19,Totterdown,Rarely,2-4 hours,1,3,4,4,4,4,3,3.6666666666666665,4,3,3,5,5,4,4.0,4
+P092,control,65-74,Living alone,NB,1,1,Easton,A few times a week,30-60 minutes,3,2,1,3,2,3,2,2.1666666666666665,3,2,2,3,1,3,2.3333333333333335,2
+P093,control,25-34,Living alone,Prefer not to say,18,5,Bishopston,A few times a week,30-60 minutes,8,3,3,2,2,3,2,2.5,3,3,2,2,3,3,2.6666666666666665,4
+P094,curiosity,35-49,Other,NB,15,2,Bedminster,A few times a month,1-2 hours,2,3,5,4,4,5,3,4.0,3,3,4,3,4,4,3.5,4
+P095,control,50-64,Living with housemates,F,17,10,Totterdown,A few times a week,Less than 30 minutes,4,3,4,4,5,3,4,3.8333333333333335,5,4,4,4,4,4,4.166666666666667,3
+P096,curiosity,35-49,Living alone,M,11,6,Bedminster,A few times a week,30-60 minutes,2,3,4,4,4,4,3,3.6666666666666665,5,3,4,4,3,4,3.8333333333333335,2
+P097,curiosity,50-64,Living with a partner,F,21,21,Redland,A few times a week,1-2 hours,5,4,2,2,3,2,3,2.6666666666666665,2,4,2,2,3,3,2.6666666666666665,1
+P098,control,25-34,Living with a partner,Prefer not to say,26,6,Clifton,Daily,Less than 30 minutes,9,5,5,4,5,4,5,4.666666666666667,5,5,5,5,5,5,5.0,2
+P099,curiosity,35-49,Living with housemates,M,25,1,Easton,Daily,1-2 hours,1,2,3,2,2,2,2,2.1666666666666665,2,3,3,2,2,2,2.3333333333333335,4
+P100,control,50-64,Living with a partner,F,22,5,Other,A few times a week,30-60 minutes,5,3,3,3,3,4,3,3.1666666666666665,3,4,3,3,2,3,3.0,3
+P101,curiosity,25-34,Living alone,M,27,9,Clifton,A few times a week,30-60 minutes,9,3,3,3,3,3,3,3.0,3,4,4,3,5,3,3.6666666666666665,4
+P102,control,18-24,Living alone,F,27,12,Other,Rarely,30-60 minutes,1,2,3,1,1,2,3,2.0,2,3,3,2,2,1,2.1666666666666665,2
+P103,control,75+,Living with a partner,Prefer not to say,17,14,Totterdown,A few times a week,30-60 minutes,9,3,3,4,4,3,4,3.5,4,4,3,3,3,3,3.3333333333333335,3
+P104,curiosity,35-49,Living with housemates,Prefer not to say,13,2,St George,A few times a month,1-2 hours,8,2,2,4,3,3,4,3.0,4,3,3,4,2,3,3.1666666666666665,4
+P105,control,25-34,Living alone,M,1,1,Bishopston,A few times a month,30-60 minutes,4,3,3,2,2,2,3,2.5,3,2,3,3,4,4,3.1666666666666665,4
+P106,control,75+,Living with children,Prefer not to say,2,1,Southville,Daily,1-2 hours,10,3,4,3,4,3,5,3.6666666666666665,5,5,4,5,5,5,4.833333333333333,3
+P107,curiosity,75+,Living with a partner,F,9,9,Clifton,A few times a month,1-2 hours,5,3,4,3,4,4,3,3.5,3,3,3,4,3,4,3.3333333333333335,3
+P108,control,35-49,Living alone,F,3,2,Easton,Daily,1-2 hours,5,1,3,3,2,2,3,2.3333333333333335,2,2,2,2,3,2,2.1666666666666665,2
+P109,control,65-74,Living alone,F,1,1,Bedminster,Never,More than 4 hours,6,2,1,2,1,3,2,1.8333333333333333,1,2,1,2,1,2,1.5,3
+P110,control,25-34,Living alone,F,21,15,Easton,Daily,1-2 hours,7,4,4,3,4,4,4,3.8333333333333335,4,4,4,4,5,3,4.0,3
+P111,control,25-34,Living with children,F,16,9,Totterdown,A few times a week,30-60 minutes,8,3,2,3,3,3,2,2.6666666666666665,2,2,2,2,1,2,1.8333333333333333,3
+P112,control,50-64,Living with housemates,F,23,22,Other,Daily,Less than 30 minutes,8,4,4,5,4,4,4,4.166666666666667,4,4,5,4,4,5,4.333333333333333,2
+P113,curiosity,50-64,Living with family,M,6,6,Bedminster,Never,30-60 minutes,2,4,3,3,3,2,3,3.0,4,3,3,3,4,4,3.5,3
+P114,curiosity,65-74,Living with housemates,M,28,11,Southville,A few times a week,1-2 hours,9,4,2,2,3,3,2,2.6666666666666665,4,3,4,4,3,3,3.5,5
+P115,curiosity,25-34,Living with a partner,F,17,16,Southville,A few times a month,Less than 30 minutes,7,4,5,4,3,3,4,3.8333333333333335,4,5,5,5,5,5,4.833333333333333,3
+P116,curiosity,65-74,Living with housemates,M,5,5,Clifton,Daily,1-2 hours,4,2,1,2,2,3,2,2.0,2,3,3,2,3,3,2.6666666666666665,3
+P117,curiosity,65-74,Living alone,F,5,1,Totterdown,A few times a month,1-2 hours,4,3,3,4,3,4,3,3.3333333333333335,3,5,3,5,4,4,4.0,4
+P118,curiosity,65-74,Living with family,F,6,2,St George,A few times a week,30-60 minutes,8,3,3,3,4,3,4,3.3333333333333335,4,4,4,4,4,4,4.0,4
+P119,curiosity,50-64,Living alone,F,3,1,Totterdown,Rarely,2-4 hours,4,2,2,3,3,3,2,2.5,3,3,3,3,2,3,2.8333333333333335,3
+P120,curiosity,35-49,Living alone,F,21,8,Other,A few times a week,Less than 30 minutes,6,2,2,3,2,2,3,2.3333333333333335,3,4,3,2,3,3,3.0,3
+P121,control,35-49,Living with a partner,NB,23,17,Easton,Daily,Less than 30 minutes,5,4,2,4,3,3,3,3.1666666666666665,3,2,3,4,2,2,2.6666666666666665,3
+P122,control,25-34,Living alone,F,5,3,Southville,Daily,1-2 hours,3,5,5,4,5,4,5,4.666666666666667,4,4,3,4,3,4,3.6666666666666665,3
+P123,curiosity,65-74,Living alone,F,21,20,Easton,A few times a week,1-2 hours,10,4,4,5,4,3,4,4.0,5,5,5,5,5,4,4.833333333333333,3
+P124,curiosity,75+,Living with a partner,M,5,2,Easton,A few times a month,1-2 hours,2,2,4,2,4,3,4,3.1666666666666665,4,4,4,5,3,3,3.8333333333333335,4
+P125,control,25-34,Other,F,10,7,Easton,Daily,30-60 minutes,9,3,4,3,5,4,3,3.6666666666666665,2,3,4,5,4,3,3.5,4
+P126,curiosity,25-34,Living alone,F,10,8,Southville,Once a month,30-60 minutes,10,4,3,4,5,4,3,3.8333333333333335,5,3,3,3,4,3,3.5,3
+P127,control,35-49,Living alone,M,19,2,Redland,A few times a week,2-4 hours,9,2,4,3,3,3,3,3.0,2,3,2,2,4,3,2.6666666666666665,2
+P128,curiosity,25-34,Living with housemates,F,17,13,Other,A few times a week,2-4 hours,1,4,4,3,4,4,4,3.8333333333333335,3,4,4,5,4,4,4.0,2
